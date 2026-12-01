@@ -1,5 +1,29 @@
 # CSE-163-Final
 
-Ajay Shah, Jack Kjar, Shreyas Sao
+Group Members: Ajay Shah, Jack Kjar, Shreyas Sao
 
-To run our project, ensure all csv files are in the same directory as all .py files, pandas and plotly are installed, and python is installed. Running main.py is sufficient for all of our EDA requirements, and main_tests.py contains all of our testing.
+Necessary Downloads: To run our project, ensure you have downloaded python, and installed the pandas and plotly libraries. No other external downloads should be necessary.
+
+File descriptions:
+- data_cleaning.py: This file reads in all of the .csv data and cleans/merges the datasets to produce the necessary files for our analysis.
+- data_analysis.py: This file uses the cleaned data and prints out necessary information for our project EDA, such as the shape of each dataset and number of missing entries.
+- variable_visualizations.py: This file produces all of the visualizations used in our project EDA.
+- question_1.py: This file produces the figure used to answer research question 1.
+- question_2.py: This file produces the figure used to answer research question 2.
+- question_3.py: This file produces the figure used to answer research question 3.
+- test_data_analysis.py: This file tests our data_analysis.py file.
+- test_data_cleaning.py: This file tests our data_cleaning.py file.
+- main.py: This file runs all of the code necessary to answer our questions. It cleans our data, performs the EDA, and produces figures to answer all of our research questions.
+- main_tests.py: This file runs all of our testing code, ensuring that our data cleaning and data analysis has no bugs.
+
+How to run our project:
+1. Ensure python is installed.
+2. Open a terminal, and install pandas and plotly using the following commands: pip install pandas, pip install plotly.
+3. Navigate to the directory where our project is downloaded, and run main.py by typing the following into your terminal: python main.py
+4. Allow this to run until you see "Done!" printed onto the terminal. At this point, our project has finished running. All datasets should be cleaned/merged as necessary, our EDA results should be printed onto the terminal, and all EDA/research question visualizations should have been created.
+
+Visualization Naming Scheme:
+Our visualizations for the EDA adhere to the following naming scheme: Any graph file starting with "injuries" is part of our EDA on "cleaned_injuries.csv", any graph file starting with "merged" is part of our EDA on "games_and_injuries.csv". Our research question graph files are labeled according to which question they answer and the type of data displayed in them.
+
+External Library Challenge Goal:
+Our group specifically chose to use Plotly to create our figures as the graphs they create are interactive. That means that downloading and locally hosting the .html files is highly encouraged, as this will allow you to better inspect our data and the conclusions we drew from it.
