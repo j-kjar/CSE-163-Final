@@ -21,7 +21,7 @@ def main() -> None:
     graph = px.scatter(out_injuries, x="season", y="Out Designations",
                        title="Out Designations per Season (2012-2025)",
                        trendline="ols")
-    graph.write_html("injuries_over_time.html")
+    graph.write_html("q1_injuries_over_time.html")
 
 
 if __name__ == "__main__":
