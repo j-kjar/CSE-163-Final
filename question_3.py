@@ -6,7 +6,6 @@ Find the NFL positions with the most and fewest injuries.
 
 import pandas as pd
 import plotly.express as px
-from plotly.graph_objs import Figure
 
 
 def count_injuries(injuries: pd.DataFrame) -> pd.Series:
@@ -27,7 +26,7 @@ def count_injuries(injuries: pd.DataFrame) -> pd.Series:
     return valid["position"].value_counts()
 
 
-def plot_injuries(counts: pd.Series) -> Figure:
+def plot_injuries(counts: pd.Series) -> px.bar:
     """
     Behavior:
     Creates a bar chart of the number of reported injuries for each position.
@@ -48,10 +47,6 @@ def plot_injuries(counts: pd.Series) -> Figure:
 def main() -> None:
     injuries = pd.read_csv("cleaned_injuries.csv")
     counts = count_injuries(injuries)
-
-    print(counts)
-    print(f"\nMost injuries: {counts.index[0]} ({counts.iloc[0]})")
-    print(f"Fewest injuries: {counts.index[-1]} ({counts.iloc[-1]})")
 
     fig = plot_injuries(counts)
     fig.write_html("injuries_by_position.html")

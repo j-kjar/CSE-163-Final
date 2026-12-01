@@ -36,38 +36,9 @@ def plot_injuries_by_rest(data: pd.DataFrame,
     return fig
 
 
-def plot_injuries_by_team(merged: pd.DataFrame,
-                          file_name: str = "q2_team_injuries.html") -> px.bar:
-    '''
-    Given a Pandas DataFrame with the injuries and teams merged, makes a
-    bar graph of the average number of injuries per game for each team
-    and saves it as a Plotly figure. Returns a Plotly figure.
-    '''
-    groups = merged.groupby('team')
-    group_by_team = groups['injuries'].agg(['mean', 'count'])
-    group_by_team = group_by_team.reset_index()
-
-    fig = px.bar(
-        group_by_team,
-        x="team",
-        y="mean",
-        hover_data=["count"],
-        labels={
-            "team": "Team",
-            "mean": "Average injuries per game",
-            "count": "Number of games",
-        },
-        title="Injuries per Game by Team (2012-2025)",
-    )
-
-    fig.write_html(file_name)
-
-    return fig
-
 def main() -> None:
     data = pd.read_csv("games_and_injuries.csv")
     plot_injuries_by_rest(data)
-    plot_injuries_by_team(data)
 
 
 if __name__ == "__main__":

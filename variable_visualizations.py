@@ -118,7 +118,7 @@ def visualizations() -> None:
 
 def main():
     visualizations()
-    print("All visualizations created!")
+    print("All EDA visualizations created!")
 
 
 if __name__ == "__main__":
