@@ -16,7 +16,8 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 - **`question_3.py`:** This file produces the figure used to answer research question 3.
 - **`test_data_analysis.py`:** This file tests our data_analysis.py file.
 - **`test_data_cleaning.py`:** This file tests our data_cleaning.py file.
-- **`main.py`:** This file runs all of the code necessary to answer our questions. It cleans our data, performs the EDA, and produces figures to answer all of our research questions.
+- **`main_data.py`:** This file runs all of the code necessary to clean/merge our data and perform an EDA on that data.
+- **`main_questions.py`:** This file runs all of the code necessary to generate the figures used to answer our research questions.
 - **`main_tests.py`:** This file runs all of our testing code, ensuring that our data cleaning and data analysis has no bugs.
 
 ## How to run our project:
@@ -24,8 +25,10 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 1. Download all the files in our repo and do not change the location of any files.
 2. Ensure python is installed.
 3. Open a terminal, and install pandas and plotly using the following commands: `pip install pandas`, `pip install plotly`.
-4. Navigate to the directory where our project is downloaded, and run `main.py` by typing the following into your terminal: `python main.py`
-5. Allow this to run until you see "Done!" printed onto the terminal. At this point, our project has finished running. All datasets should be cleaned/merged as necessary, our EDA results should be printed onto the terminal, and all EDA/research question visualizations should have been created.
+4. Navigate to the directory where our project is downloaded, and run `main_data.py` by typing the following into your terminal: `python main_data.py`
+5. Allow this to run until you see "Data cleaned and EDA completed!" printed onto the terminal. At this point, our data has been cleaned and an EDA has been performed on it.
+6. Run `main_questions.py` by typing the following into the same terminal from above: `python main_questions.py`
+7. Allow this to run until you see "Questions answered!" printed onto the terminal. At this point, all of the visualizations necessary to answer our research questions have been created.
 
 ## Visualization Naming Scheme:
 
