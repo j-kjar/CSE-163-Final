@@ -49,7 +49,7 @@ def main() -> None:
     counts = count_injuries(injuries)
 
     fig = plot_injuries(counts)
-    fig.write_html("injuries_by_position.html")
+    fig.write_html("q3_injuries_by_position.html")
 
 
 if __name__ == "__main__":
