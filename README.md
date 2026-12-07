@@ -2,11 +2,11 @@
 
 **Group Members:** Ajay Shah, Jack Kjar, Shreyas Sao
 
-## Necessary Downloads:
+## Necessary Downloads
 
 To run our project, ensure you have downloaded python, and installed the pandas and plotly libraries. No other external downloads should be necessary.
 
-## File descriptions:
+## File descriptions
 
 - **`data_cleaning.py`:** This file reads in all of the .csv data and cleans/merges the datasets to produce the necessary files for our analysis.
 - **`data_analysis.py`:** This file uses the cleaned data and prints out necessary information for our project EDA, such as the shape of each dataset and number of missing entries.
@@ -20,7 +20,7 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 - **`main_questions.py`:** This file runs all of the code necessary to generate the figures used to answer our research questions.
 - **`main_tests.py`:** This file runs all of our testing code, ensuring that our data cleaning and data analysis has no bugs.
 
-## How to run our project:
+## How to run our project
 
 1. Download all the files in our repo and do not change the location of any files.
 2. Ensure python is installed.
@@ -30,10 +30,10 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 6. Run `main_questions.py` by typing the following into the same terminal from above: `python main_questions.py`
 7. Allow this to run until you see "Questions answered!" printed onto the terminal. At this point, all of the visualizations necessary to answer our research questions have been created.
 
-## Visualization Naming Scheme:
+## Visualization Naming Scheme
 
 Our visualizations for the EDA adhere to the following naming scheme: Any graph file starting with "injuries" is part of our EDA on "cleaned_injuries.csv", any graph file starting with "merged" is part of our EDA on "games_and_injuries.csv". Our research question graph files are labeled according to which question they answer and the type of data displayed in them.
 
-## External Library Challenge Goal:
+## External Library Challenge Goal
 
 Our group specifically chose to use Plotly to create our figures as the graphs they create are interactive. That means that downloading and locally hosting the .html files is highly encouraged, as this will allow you to better inspect our data and the conclusions we drew from it.
