@@ -19,5 +19,6 @@ def main() -> None:
     variable_visualizations.main()
     print("Data cleaned and EDA completed!")
 
+
 if __name__ == "__main__":
     main()
