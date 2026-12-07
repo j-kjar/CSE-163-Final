@@ -18,5 +18,6 @@ def main() -> None:
     question_3.main()
     print("Questions answered!")
 
+
 if __name__ == "__main__":
     main()
