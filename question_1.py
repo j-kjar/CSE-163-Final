@@ -20,7 +20,8 @@ def main() -> None:
 
     graph = px.scatter(out_injuries, x="season", y="Out Designations",
                        title="Out Designations per Season (2012-2025)",
-                       trendline="ols")
+                       trendline="ols", color_discrete_sequence=["#32006e"],
+                       trendline_color_override="rgb(232,211,162)")
     graph.write_html("q1_injuries_over_time.html")
 
 
