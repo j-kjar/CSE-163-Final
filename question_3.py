@@ -41,6 +41,7 @@ def plot_injuries(counts: pd.Series) -> px.bar:
         y=counts.values,
         title="Reported NFL Injuries by NFL Position 2012 -2025",
         labels={"x": "Position", "y": "Number of Injuries"},
+        color_discrete_sequence=["#32006e"]
     )
 
 
