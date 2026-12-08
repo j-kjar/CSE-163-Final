@@ -9,6 +9,9 @@ import test_data_cleaning
 
 
 def main() -> None:
+    """
+    Calls all of our testing functions.
+    """
     test_data_cleaning.main()
     test_data_analysis.main()
 
