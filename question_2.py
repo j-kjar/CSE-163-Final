@@ -29,6 +29,7 @@ def plot_injuries_by_rest(data: pd.DataFrame,
             "count": "Number of games",
         },
         title="Injuries per Game by Days of Rest (2012-2025)",
+        color_discrete_sequence=["#32006e"]
     )
 
     fig.write_html(file_name)
