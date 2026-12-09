@@ -19,6 +19,9 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 - **`main_data.py`:** This file runs all of the code necessary to clean/merge our data and perform an EDA on that data.
 - **`main_questions.py`:** This file runs all of the code necessary to generate the figures used to answer our research questions.
 - **`main_tests.py`:** This file runs all of our testing code, ensuring that our data cleaning and data analysis has no bugs.
+- **`cleaned_injuries.csv`:** This file contains the merged and cleaned data from all the injuries_<year>.csv files that is necessary for our analysis.
+- **`games_and_injuries.csv`:** This file contains the data from cleaned_injuries.csv merged with data from games.csv. It is used to answer our second research question about rest days and injuries.
+- **`/test_data`**: This directory contains all the data files we created to test our code.
 
 ## How to run our project
 
