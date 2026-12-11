@@ -4,7 +4,7 @@
 
 ## Necessary Downloads
 
-To run our project, ensure you have downloaded python, and installed the pandas and plotly libraries. No other external downloads should be necessary (except for the actual project repo).
+To run our project, ensure you have downloaded python, and installed the pandas and plotly libraries. No other external downloads should be necessary (except for the actual project repo including all of our datasets and python scripts).
 
 ## File descriptions
 
