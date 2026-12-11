@@ -32,6 +32,7 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 5. Allow this to run until you see "Data cleaned and EDA completed!" printed onto the terminal. At this point, our data has been cleaned and an EDA has been performed on it.
 6. Run `main_questions.py` by typing the following into the same terminal from above: `python main_questions.py`
 7. Allow this to run until you see "Questions answered!" printed onto the terminal. At this point, all of the visualizations necessary to answer our research questions have been created.
+8. If you wish to run our tests, type the following command into the same terminal as mentioned above: `python main_tests.py`. Allow this to run until you see "All tests passed!" printed onto the terminal twice. At this point, our code has been tested.
 
 ## Visualization Naming Scheme
 
