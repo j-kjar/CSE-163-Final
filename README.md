@@ -22,6 +22,11 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 - **`cleaned_injuries.csv`:** This file contains the merged and cleaned data from all the injuries_<year>.csv files that is necessary for our analysis.
 - **`games_and_injuries.csv`:** This file contains the data from cleaned_injuries.csv merged with data from games.csv. It is used to answer our second research question about rest days and injuries.
 - **`/test_data`**: This directory contains all the data files we created to test our code.
+- **`q1_injuries_over_time.html`**: This file contains the html code for our graph showing the number of "out" designations for each year in the NFL between 2012 and 2025. Used in answering question 1.
+- **`q2_rest_days.html`**: This file contains the html code for our graph showing the number of "out" designations for each amount of rest days in the NFL between 2012 and 2025. Used in answering question 2.
+- **`q13_injuries_by_position.html`**: This file contains the html code for our graph showing the number of "out" designations for each position group in the NFL between 2012 and 2025. Used in answering question 3.
+
+
 
 ## How to run our project
 
