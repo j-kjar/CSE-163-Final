@@ -33,7 +33,7 @@ To run our project, ensure you have downloaded python, and installed the pandas 
 1. Download all the files in our repo and do not change the location of any files.
 2. Ensure python is installed.
 3. Open a terminal, and install pandas and plotly using the following commands: `pip install pandas`, `pip install plotly`.
-4. Navigate to the directory where our project is downloaded, and run `main_data.py` by typing the following into your terminal: `python main_data.py`
+4. Navigate to the directory where our project is downloaded, open the terminal, and run `main_data.py` by typing the following into your terminal: `python main_data.py`
 5. Allow this to run until you see "Data cleaned and EDA completed!" printed onto the terminal. At this point, our data has been cleaned and an EDA has been performed on it.
 6. Run `main_questions.py` by typing the following into the same terminal from above: `python main_questions.py`
 7. Allow this to run until you see "Questions answered!" printed onto the terminal. At this point, all of the visualizations necessary to answer our research questions have been created.
